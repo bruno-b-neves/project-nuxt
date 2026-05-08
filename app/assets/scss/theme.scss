@@ -1,0 +1,42 @@
+
+$neutral-100: #f7f5f1;
+$neutral-200: #ece6dd;
+$neutral-300: #ded6ca;
+$neutral-400: #c7beaf;
+$neutral-500: #ada393;
+$neutral-600: #8d8475;
+$neutral-700: #6d6659;
+$neutral-800: #4d483f;
+$neutral-900: #2e2b26;
+
+$green-100: #edf5ea;
+$green-200: #d9ead4;
+$green-300: #bfd9b9;
+$green-400: #9dc295;
+$green-500: #7aa06f;
+$green-600: #5f8057;
+$green-700: #496447;
+$green-800: #334836;
+$green-900: #1f2d24;
+
+:root {
+	--neutral-100: #{$neutral-100};
+	--neutral-200: #{$neutral-200};
+	--neutral-300: #{$neutral-300};
+	--neutral-400: #{$neutral-400};
+	--neutral-500: #{$neutral-500};
+	--neutral-600: #{$neutral-600};
+	--neutral-700: #{$neutral-700};
+	--neutral-800: #{$neutral-800};
+	--neutral-900: #{$neutral-900};
+
+	--green-100: #{$green-100};
+	--green-200: #{$green-200};
+	--green-300: #{$green-300};
+	--green-400: #{$green-400};
+	--green-500: #{$green-500};
+	--green-600: #{$green-600};
+	--green-700: #{$green-700};
+	--green-800: #{$green-800};
+	--green-900: #{$green-900};
+}
